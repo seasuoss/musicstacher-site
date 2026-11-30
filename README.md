@@ -1,5 +1,5 @@
 # MusicStacher download site
 
-This folder is the complete static website. Copy its contents into the public `musicstacher-site` repository, then enable GitHub Pages from **Settings → Pages → Deploy from a branch → main / root**. It will be available at `https://seasuoss.github.io/musicstacher-site/`.
+This folder is the complete static website, published at <https://seasuoss.github.io/musicstacher-site/> from the public `musicstacher-site` repository's `main` branch.
 
-The site downloads the Windows setup from the latest release in this repository. Upload `MusicStacher-Setup.exe` and `MusicStacher-Portable.zip` to a GitHub Release here after creating the repository.
+The download buttons use the latest release in `seasuoss/musicstacher-site`. For a new desktop version, upload `MusicStacher-Setup.exe` and `MusicStacher-Portable.zip` to a release in that repository.
